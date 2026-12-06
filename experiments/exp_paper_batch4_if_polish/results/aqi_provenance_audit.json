@@ -1,0 +1,26 @@
+{
+ "data_path": "data/full437.h5 (user-provided; not redistributed)",
+ "is_small": false,
+ "N_raw": 437,
+ "N_kept": 326,
+ "T": 8760,
+ "overall_miss_rate": 0.13424797602039384,
+ "raw_miss_rate": 0.13424797602039384,
+ "train_miss_rate": 0.15411613639606225,
+ "test_miss_rate": 0.09968696570451574,
+ "block_len_P50": 1.0,
+ "block_len_P90": 4.0,
+ "block_len_max": 2781.0,
+ "lat_range": [
+  21.468900680541992,
+  41.21500015258789
+ ],
+ "lon_range": [
+  110.86666870117188,
+  119.76200103759766
+ ],
+ "n_h_tr": 3732,
+ "n_h_va": 72,
+ "n_h_te": 240,
+ "n_h_te_aci": 120
+}

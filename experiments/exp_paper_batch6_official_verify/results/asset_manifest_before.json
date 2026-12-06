@@ -1,0 +1,65 @@
+{
+ "na100_dir": "<PATH>",
+ "batch1_dir": "<PATH>",
+ "batch15_dir": "<PATH>",
+ "batch3_dir": "<PATH>",
+ "batch4_dir": "<PATH>",
+ "old_assets": {
+  "exp_advect_stg_gatekeeper/cache/data.npz": "dcb240f52c4dc0d6c677fc4934a3823a11c898fc4bd1b876eea5a0ac54ecc1c2",
+  "exp_advect_stg_gatekeeper/cache/meta.npz": "622471e49317535e77f62c2ad913de02765b9f8593011093777de7e11ff24c42",
+  "exp_geosyn_causal_ablation/cache/data_causal.npz": "c7f03bb6a4ccacc38eff8e8dc2242e04cfd4cea888ad12a2ae4304892741ca6b",
+  "exp_geosyn_causal_ablation/cache/stats_causal.npz": "549ac52824df3c21b023a0cff661c0aa5fa74ad94477850ddbc4028b0b8dbd54",
+  "exp_paper_main_baselines/src/core.py": "8f5c2cbc3568b2169d95901b3678527be7e45206578626448568a82879efa38a",
+  "exp_paper_main_baselines/src/metrics.py": "8a48a5d433b6a2d18190cd0d38e501d8eee855ab7fb8bc150ce3f92fcabe5888",
+  "exp_paper_main_baselines/src/analysis.py": "910f133751365f28540773aba451ca2bdd60fd1b67a173a3c5a1b4a7c9bf0ab3",
+  "exp_paper_batch1_5/src/models_b15.py": "d9490a2a9e4941fe94de69177adcbf6485b7f0f86e0e661a2eba6a5a7b9eb9e8",
+  "exp_paper_batch1_5/src/propagation.py": "dbb7c73837eb842da919299beca18f6a1bed9b2bebc39a2accfdf3896d62cbb2",
+  "exp_paper_batch3_wrapup/src/plugplay_and_phy.py": "9e30d3dd09822336da231a8e75a4e24f9e30e8ca276c9a9437cf7a1d3ad18ff0",
+  "exp_paper_batch4_addendum/results/mask_manifest.json": "17f0ca70df1a48c79200a35ff1268b70d2ba22407449f21714c8bcc60f41ab02",
+  "exp_paper_main_baselines/checkpoints/syn_42.pt": "dd8cf8cb3e672ff3ced32e12af81db82bbd85c95a4860e395fd88306adca380b",
+  "exp_paper_main_baselines/checkpoints/syn_102.pt": "27791bc7a7c876d0adde7258924da9d851a60592b5fa0f6112510a61dc8cc755",
+  "exp_paper_main_baselines/checkpoints/syn_202.pt": "d9d1b27fe3d22fbb9342f71851d051c1da638c3d8c26cc72cb7a448e5ca97b4a",
+  "exp_paper_main_baselines/checkpoints/patchtst_42.pt": "3e7827a41160e41ce07978bf991970b68de142773c4698fb8141b89b02d450ca",
+  "exp_paper_main_baselines/checkpoints/patchtst_102.pt": "2dcc0a01750fb91383023f10317a3f2399d45ea20f1bfa780ea4c6b383e697d5",
+  "exp_paper_main_baselines/checkpoints/patchtst_202.pt": "66ff48cf89c1d39c01d228f347ddcd45d714650b4d409736928f79b671cc9365",
+  "exp_paper_main_baselines/checkpoints/gwnet_42.pt": "73a92590cae1968e7b83b7e04b9b02996ee486b39b8907e3e25247673908c0c5",
+  "exp_paper_main_baselines/checkpoints/gwnet_102.pt": "32f55355e404ab7be7ea43fd4007ccda4f86650d15971e67c04b051eb0cfea5f",
+  "exp_paper_main_baselines/checkpoints/gwnet_202.pt": "3b0ecdc78921453521114f13675752aa2721adc7b52b5836cf478b4ee313383b",
+  "exp_paper_batch1_5/checkpoints/norel_42.pt": "d530ce26054a252107031bc1055aa32bb592449a4e15534c867415fb839a4908",
+  "exp_paper_batch1_5/checkpoints/norel_102.pt": "fb6d3aa3a10e0ed5b8129da7fe4b803d5dda9abedbb03eb322ff600cc142f934",
+  "exp_paper_batch1_5/checkpoints/norel_202.pt": "9891e79c916a1731dc59e34335095c0eef1f7a577dcca51f9598f708a2dd4927",
+  "exp_paper_batch1_5/checkpoints/s2t_42.pt": "235ea916534143c755409d415568318ebc2dc4176cbb854453e4e29255e5f060",
+  "exp_paper_batch1_5/checkpoints/s2t_102.pt": "8e6a6338e4e9bcfc82b50805b6a73903d1be606be1422105c73553fa8f3bc93b",
+  "exp_paper_batch1_5/checkpoints/s2t_202.pt": "aaf394408be3aa345a0e26ad654971ad8557ef5f5ea6146e98d5be482cebb5a6"
+ },
+ "vendor": {
+  "S2Transformer": {
+   "commit": "2f028c2247fffdade87fa3ec993461d82a4fcb5a",
+   "expect_commit": "2f028c2247fffdade87fa3ec993461d82a4fcb5a",
+   "files": {
+    "exp_paper_batch6_official_verify/vendor/S2Transformer/models/S2Transformer.py": "d3a979248c43c7328e18791d9f669f9d3f150b4732080175afb595bf5b9fedaa",
+    "exp_paper_batch6_official_verify/vendor/S2Transformer/models/Attention.py": "5d6da1ca8d39ca79e153c727c2b890fe12649edaf8095fc404b63b8dfc1a53d3",
+    "exp_paper_batch6_official_verify/vendor/S2Transformer/utils/graph_algo.py": "e534fbb8d1fbfaf4a17cedd5b0e18393d17bad51ef413201afbb7fef20b8667f",
+    "exp_paper_batch6_official_verify/vendor/S2Transformer/data_provider/data_loader.py": "97daead0c625717eca538d828459365454619fdee52219067b83687ee8d993d9",
+    "exp_paper_batch6_official_verify/vendor/S2Transformer/exp/exp_main.py": "cbac90befe65d29aae81dd9b91f40d059e3f949f202d4a28c2f2b745c80a761c",
+    "exp_paper_batch6_official_verify/vendor/S2Transformer/dataset/embedded_lonlat.npy": "0bee2b33eed119be65a404ee6a9b3463df4a336981ad1073148c3457b8513f91"
+   }
+  },
+  "weather5k": {
+   "commit": "2a5f1a2f34aba98bb2c10298cdfff6c055a56cf8",
+   "expect_commit": "2a5f1a2f34aba98bb2c10298cdfff6c055a56cf8",
+   "files": {
+    "exp_paper_batch6_official_verify/vendor/WEATHER-5K/models/PatchTST.py": "c86d838011569bc7dfaa5dd04d0f01827606ef66e888b667a948f1518b3d0015",
+    "exp_paper_batch6_official_verify/vendor/WEATHER-5K/layers/Transformer_EncDec.py": "031b26a6ed774442bfb4cf316d4a605f7642cd652a4c2b82f5e3d1fcdc47b098",
+    "exp_paper_batch6_official_verify/vendor/WEATHER-5K/layers/SelfAttention_Family.py": "0dc5b7b0c25d1f28381cd2b0083a4a3fea23ad2cc49afe78f21c6348adc82e00",
+    "exp_paper_batch6_official_verify/vendor/WEATHER-5K/layers/Embed.py": "0a29593e3796b5a3798bd3d37c1150fc2256c559abdee36e83eecd1a05787247",
+    "exp_paper_batch6_official_verify/vendor/WEATHER-5K/run.py": "45e7f59145a190faf2e511b2ad0154365ebd0520a474b07587808ff419294941",
+    "exp_paper_batch6_official_verify/vendor/WEATHER-5K/scripts/weather-5k/PatchTST.sh": "281674494a8ac1d2470095dfb066e38ae955d99cac4995bdd0e8bdb1a905884a"
+   }
+  }
+ },
+ "python": "3.10.9 | packaged by Anaconda, Inc. | (main, Mar  1 2023, 18:18:15) [MSC v.1916 64 bit (AMD64)]",
+ "torch": "2.7.1+cu118",
+ "device": "cuda",
+ "device_name": "NVIDIA GeForce RTX 4090"
+}

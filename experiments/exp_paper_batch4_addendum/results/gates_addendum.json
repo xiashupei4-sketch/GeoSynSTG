@@ -1,0 +1,179 @@
+{
+  "ADD-G1": {
+    "status": "PASS",
+    "asset_diff": [],
+    "tests": {
+      "T1": "PASS",
+      "T2": "PASS",
+      "T3": "PASS",
+      "T4": "PASS",
+      "T5": "PASS",
+      "T6": "PASS",
+      "T7": "PASS"
+    },
+    "failed_assertions": [],
+    "note": "相关断言通过且旧资产哈希一致"
+  },
+  "ADD-G2": {
+    "status": "PASS",
+    "engineering_status": "PASS",
+    "a0": {
+      "anchors": {
+        "STG-NoRel": {
+          "clean": 1.24309,
+          "stress": 1.42105,
+          "d": 0.17796
+        },
+        "Frozen +Rel": {
+          "clean": 1.24308,
+          "stress": 1.25825,
+          "d": 0.01517
+        },
+        "Retrained DualRel": {
+          "clean": 1.24388,
+          "stress": 1.26251,
+          "d": 0.01863
+        }
+      },
+      "observed": {
+        "STG-NoRel": {
+          "clean": 1.2431011512864982,
+          "stress": 1.4210022453100557,
+          "d": 0.17790109402355725
+        },
+        "Frozen +Rel": {
+          "clean": 1.2430699512032068,
+          "stress": 1.258261891649748,
+          "d": 0.01519194044654141
+        },
+        "Retrained DualRel": {
+          "clean": 1.243885605630947,
+          "stress": 1.2624843485860986,
+          "d": 0.018598742955151293
+        }
+      },
+      "delta": {
+        "STG-NoRel": {
+          "clean": 1.1151286498201074e-05,
+          "stress": -4.775468994422383e-05,
+          "d": -5.890597644275797e-05
+        },
+        "Frozen +Rel": {
+          "clean": -1.004879679311621e-05,
+          "stress": 1.1891649748019262e-05,
+          "d": 2.1940446541411293e-05
+        },
+        "Retrained DualRel": {
+          "clean": 5.605630946980966e-06,
+          "stress": -2.5651413901428555e-05,
+          "d": -3.125704484870789e-05
+        }
+      },
+      "max_abs_delta": 5.890597644275797e-05,
+      "tolerance": 0.005,
+      "status": "PASS",
+      "note": "旧锚点为 3 种子均值、打印精度 1e-5；本机 BF16 autocast 与硬件差异容忍 5e-3。"
+    },
+    "science_conclusion": "全部复现",
+    "improved_masks": {
+      "STG-NoRel": {
+        "n_improved": 0,
+        "n_masks": 10,
+        "median_reduction_pct": 0.0,
+        "worst_mask": "m1001",
+        "worst_reduction_pct": 0.0,
+        "worst_reduction_mask": "m1001",
+        "median_D": 0.20648187041650007,
+        "median_abs_stress_improvement": 0.0
+      },
+      "Frozen +Rel": {
+        "n_improved": 10,
+        "n_masks": 10,
+        "median_reduction_pct": 91.59584238236579,
+        "worst_mask": "m1007",
+        "worst_reduction_pct": 88.62368366503857,
+        "worst_reduction_mask": "m1006",
+        "median_D": 0.017676870632086082,
+        "median_abs_stress_improvement": 0.19003104570654572
+      },
+      "Retrained DualRel": {
+        "n_improved": 10,
+        "n_masks": 10,
+        "median_reduction_pct": 89.38056747611802,
+        "worst_mask": "m1007",
+        "worst_reduction_pct": 86.89383300869247,
+        "worst_reduction_mask": "m1006",
+        "median_D": 0.02221372839553848,
+        "median_abs_stress_improvement": 0.18591240635665418
+      }
+    },
+    "note": "10 个新掩码全部纳入；报告的是 NA-100 固定比例、固定时长受控断报的空间敏感性。"
+  },
+  "ADD-G3": {
+    "status": "BLOCKED",
+    "arrival_time": "UNKNOWN",
+    "field_definition": "PARTIAL",
+    "isd_evidence": {
+      "status": "PARTIAL",
+      "n_rows": 78,
+      "neg_all_equal": 22,
+      "zero_all_equal": 24,
+      "neg_rows": 25,
+      "zero_rows": 24,
+      "pos_rows": 29,
+      "pos_with_post_hour_value": 12,
+      "isd_sha256": {
+        "72405013743_2014.csv": "d2c232e9bcae6d5956eec4a73251c91e5cf0238fb58905b73aba5c0287c8dc66",
+        "72438093819_2015.csv": "9f471b9db097516acbd0bb168b18530b4494c3b1b333e5adf3bdf75510b65692",
+        "72438093819_2021.csv": "50180e27d7c232d809418cced8250f32e70824006a059f95bd6a1abd34439c83",
+        "72446003947_2014.csv": "187e34ad45160500be0c94c3955ee162727dc53d6a6cf4093fa6b8ae92c7ab72",
+        "72446003947_2017.csv": "c1ed5821147989a5376c6c0a3dcaec434e219e3fd4eb92e8a9ed8082b0c98e1c",
+        "72502014734_2014.csv": "860dcd6636a524ef13b01c394f3fd5bf8e7ec43560f52a9001a7324219eb1c23"
+      },
+      "source_url": "https://noaa-global-hourly-pds.s3.amazonaws.com/<year>/<station_id>.csv",
+      "note": "22/25 个负偏移与 24/24 个零偏移样例逐要素等于名义时刻+TIME_DIFF；12/29 个正偏移样例至少有一个要素来自名义整点之后，其余正偏移样例使用整点或整点前观测。少数负偏移样例的 TIME_DIFF 也与逐要素来源偏移不一致，故 TIME_DIFF 只能作为行级辅助筛查，不能视为逐要素精确观测时刻。"
+    },
+    "historical_rows": {
+      "pos_allvalid5": 4964,
+      "total_station_hours": 8764800,
+      "pos_anyvalid": 59547,
+      "sentinel": 8061
+    },
+    "affected_windows": {
+      "test": {
+        "affected": 175,
+        "denominator": 727,
+        "pct": 24.07152682255846
+      },
+      "train": {
+        "affected": 2000,
+        "denominator": 5108,
+        "pct": 39.15426781519186
+      },
+      "val": {
+        "affected": 102,
+        "denominator": 362,
+        "pct": 28.176795580110497
+      }
+    },
+    "b2_status": "PASS",
+    "b2": {
+      "b2_status": "PASS",
+      "n_test_snapshots": 727,
+      "n_affected_snapshots": 175,
+      "affected_pct": 24.07152682255846,
+      "n_affected_station_pairs": 248,
+      "note": "截断仅移除 t_obs>t0 且原掩码有效的输入，并用截至 t0 的最近有效值 LOCF；NaN/999999 观测时刻记为 UNKNOWN，不触发截断。",
+      "n_rows": 162
+    },
+    "stage_status": {
+      "field_semantics": "BLOCKED",
+      "field_semantics_detail": "PARTIAL",
+      "alignment": "PASS",
+      "truncation_boundary": "PASS",
+      "b2": "PASS",
+      "arrival_time": "UNKNOWN"
+    },
+    "note": "业务报文到达时间无日志，记 UNKNOWN；B2 为冻结权重、原训练统计保留的评估期敏感性检查。TIME_DIFF 单位与负/零偏移符号已确认，但正偏移不能视为逐要素精确观测时刻，故字段语义记 BLOCKED（partial）。"
+  }
+}

@@ -1,0 +1,152 @@
+[
+  {
+    "name": "corrformer_102.pt",
+    "size": 2168414,
+    "mtime": 1796317202.61
+  },
+  {
+    "name": "corrformer_202.pt",
+    "size": 2168414,
+    "mtime": 1796317401.692
+  },
+  {
+    "name": "corrformer_42.pt",
+    "size": 2168414,
+    "mtime": 1796317014.639
+  },
+  {
+    "name": "gwnet_102.pt",
+    "size": 2245083,
+    "mtime": 1796316672.642
+  },
+  {
+    "name": "gwnet_202.pt",
+    "size": 2245083,
+    "mtime": 1796316825.623
+  },
+  {
+    "name": "gwnet_42.pt",
+    "size": 2245083,
+    "mtime": 1796316518.911
+  },
+  {
+    "name": "gwnet_noadp_102.pt",
+    "size": 1972699,
+    "mtime": 1796350595.503
+  },
+  {
+    "name": "gwnet_noadp_202.pt",
+    "size": 1972699,
+    "mtime": 1796350737.85
+  },
+  {
+    "name": "gwnet_noadp_42.pt",
+    "size": 1972699,
+    "mtime": 1796350444.216
+  },
+  {
+    "name": "itrans_102.pt",
+    "size": 1900161,
+    "mtime": 1796312386.993
+  },
+  {
+    "name": "itrans_202.pt",
+    "size": 1900161,
+    "mtime": 1796312449.011
+  },
+  {
+    "name": "itrans_42.pt",
+    "size": 1900161,
+    "mtime": 1796312325.742
+  },
+  {
+    "name": "lstm_102.pt",
+    "size": 1810837,
+    "mtime": 1796312160.001
+  },
+  {
+    "name": "lstm_202.pt",
+    "size": 1810837,
+    "mtime": 1796312264.257
+  },
+  {
+    "name": "lstm_42.pt",
+    "size": 1810837,
+    "mtime": 1796312054.956
+  },
+  {
+    "name": "patchtst_102.pt",
+    "size": 1989490,
+    "mtime": 1796311883.372
+  },
+  {
+    "name": "patchtst_202.pt",
+    "size": 1989490,
+    "mtime": 1796311950.962
+  },
+  {
+    "name": "patchtst_42.pt",
+    "size": 1989490,
+    "mtime": 1796311816.056
+  },
+  {
+    "name": "s2_102.pt",
+    "size": 2029613,
+    "mtime": 1796317691.059
+  },
+  {
+    "name": "s2_202.pt",
+    "size": 2029613,
+    "mtime": 1796317854.249
+  },
+  {
+    "name": "s2_42.pt",
+    "size": 2029613,
+    "mtime": 1796317545.702
+  },
+  {
+    "name": "stgcn_102.pt",
+    "size": 1938981,
+    "mtime": 1796316269.271
+  },
+  {
+    "name": "stgcn_202.pt",
+    "size": 1938981,
+    "mtime": 1796316368.667
+  },
+  {
+    "name": "stgcn_42.pt",
+    "size": 1938981,
+    "mtime": 1796316171.577
+  },
+  {
+    "name": "syn_102.pt",
+    "size": 2255021,
+    "mtime": 1796350082.104
+  },
+  {
+    "name": "syn_202.pt",
+    "size": 2255021,
+    "mtime": 1796350168.79
+  },
+  {
+    "name": "syn_42.pt",
+    "size": 2255021,
+    "mtime": 1796349996.944
+  },
+  {
+    "name": "timemixer_102.pt",
+    "size": 2132997,
+    "mtime": 1796312640.857
+  },
+  {
+    "name": "timemixer_202.pt",
+    "size": 2132997,
+    "mtime": 1796312740.205
+  },
+  {
+    "name": "timemixer_42.pt",
+    "size": 2132997,
+    "mtime": 1796312541.683
+  }
+]

@@ -1,0 +1,9 @@
+{
+  "b2_status": "PASS",
+  "n_test_snapshots": 727,
+  "n_affected_snapshots": 175,
+  "affected_pct": 24.07152682255846,
+  "n_affected_station_pairs": 248,
+  "note": "截断仅移除 t_obs>t0 且原掩码有效的输入，并用截至 t0 的最近有效值 LOCF；NaN/999999 观测时刻记为 UNKNOWN，不触发截断。",
+  "n_rows": 162
+}

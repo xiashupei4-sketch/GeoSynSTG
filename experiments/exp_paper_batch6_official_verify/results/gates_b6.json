@@ -1,0 +1,16 @@
+{
+  "B6-G1": {
+    "pass_": true,
+    "note": "T1–T8 全 PASS 且旧资产 SHA-256 运行前后零变动"
+  },
+  "B6-G2": {
+    "pass_": true,
+    "note": "Clean 横向对齐表齐全且核心数值列无 NaN/Inf"
+  },
+  "B6-G3": {
+    "pass_": true,
+    "note": "断报外溢排名反转=False，冻结折扣显著抑制=True → 部分复现"
+  },
+  "overall_pass": true,
+  "verdict": "部分复现"
+}

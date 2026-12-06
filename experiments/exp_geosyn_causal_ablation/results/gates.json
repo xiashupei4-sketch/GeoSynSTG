@@ -1,0 +1,150 @@
+{
+  "best_model": "M16-GeoSynSTG",
+  "val_uniform_span_h": 8664,
+  "n_val_snap": 256,
+  "C1": {
+    "pass_": true,
+    "tests_7_pass": true,
+    "provenance_audit": true,
+    "detail": {
+      "Climatology:TMP": {
+        "p_one_sided": 0.0,
+        "mean_diff": -1.4505540140945665,
+        "ok": true
+      },
+      "Climatology:WSPD": {
+        "p_one_sided": 0.0,
+        "mean_diff": -0.21248213194674556,
+        "ok": true
+      },
+      "Climatology:SLP": {
+        "p_one_sided": 0.0,
+        "mean_diff": -2.5159288114776914,
+        "ok": true
+      },
+      "G1-LocalGAT:TMP": {
+        "p_one_sided": 0.0,
+        "mean_diff": -0.06978865885231386,
+        "ok": true
+      },
+      "G1-LocalGAT:WSPD": {
+        "p_one_sided": 0.0,
+        "mean_diff": -0.02356680064142221,
+        "ok": true
+      },
+      "G1-LocalGAT:SLP": {
+        "p_one_sided": 0.0,
+        "mean_diff": -0.13817645019775315,
+        "ok": true
+      }
+    }
+  },
+  "C2": {
+    "pass_": true,
+    "C2a": {
+      "pass_": true,
+      "detail": {
+        "TMP": {
+          "p_CRPS": 0.0,
+          "p_twCRPS95": 0.0,
+          "ok": true
+        },
+        "WSPD": {
+          "p_CRPS": 0.0,
+          "p_twCRPS95": 0.0,
+          "ok": true
+        },
+        "SLP": {
+          "p_CRPS": 0.0,
+          "p_twCRPS95": 0.003,
+          "ok": true
+        }
+      }
+    },
+    "C2b": {
+      "pass_": true,
+      "sig_better_vars": 3,
+      "degraded_vars": 0,
+      "detail": {
+        "TMP": {
+          "p_CRPS": 0.0,
+          "better": true,
+          "degraded": false
+        },
+        "WSPD": {
+          "p_CRPS": 0.0,
+          "better": true,
+          "degraded": false
+        },
+        "SLP": {
+          "p_CRPS": 0.0,
+          "better": true,
+          "degraded": false
+        }
+      }
+    },
+    "C2c_report": {
+      "TMP": {
+        "full_test_CRPS_diff": 0.0002933803248879041,
+        "p_one_sided": 0.733,
+        "native_missing_CRPS": 1.2533639209738994,
+        "native_missing_CRPS_NoRel": 1.2531277801969272,
+        "stress30_CRPS": 1.9748025757245544,
+        "stress30_CRPS_NoRel": 2.21067899543225
+      },
+      "WSPD": {
+        "full_test_CRPS_diff": 0.00021783529600805096,
+        "p_one_sided": 0.85,
+        "native_missing_CRPS": 0.857839682819234,
+        "native_missing_CRPS_NoRel": 0.8575575536451584,
+        "stress30_CRPS": 0.9993966296736255,
+        "stress30_CRPS_NoRel": 1.0411690661368864
+      },
+      "SLP": {
+        "full_test_CRPS_diff": 0.0027987171998200555,
+        "p_one_sided": 0.983,
+        "native_missing_CRPS": 1.0685015706583207,
+        "native_missing_CRPS_NoRel": 1.0665009664099903,
+        "stress30_CRPS": 1.8442445053442984,
+        "stress30_CRPS_NoRel": 2.1622533481699997
+      }
+    }
+  },
+  "C3": {
+    "pass_": true,
+    "coverage": {
+      "TMP": 0.9005202929192769,
+      "WSPD": 0.9000613283348434,
+      "WB": 0.9001017913044213,
+      "SLP": 0.8999840163653684
+    },
+    "exante": {
+      "TMP": 0.8982527200468171,
+      "WSPD": 0.9065112016478166,
+      "WB": 0.9141172928433389,
+      "SLP": 0.8950201730928938
+    },
+    "fixed_winkler": {
+      "TMP": 10.553469439442493,
+      "WSPD": 7.929086162244077,
+      "WB": 8.451233590953136,
+      "SLP": 10.89280536729717
+    },
+    "norm_fixed_winkler_mean": 1.62235498974762,
+    "G1_fixed_winkler": {
+      "TMP": 11.171835583396316,
+      "WSPD": 8.12760407460604,
+      "WB": 9.027276069040038,
+      "SLP": 12.088009070533227
+    },
+    "FreeSuper_fixed_winkler": {
+      "TMP": 11.014906908671227,
+      "WSPD": 8.059930584096106,
+      "WB": 8.84438830953092,
+      "SLP": 11.412236151365065
+    },
+    "G1_norm": 1.7106192666932858,
+    "FreeSuper_norm": 1.6729812268720874
+  },
+  "overall_pass": true
+}

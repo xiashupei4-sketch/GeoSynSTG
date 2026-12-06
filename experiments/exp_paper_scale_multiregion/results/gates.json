@@ -1,0 +1,416 @@
+{
+  "gates": {
+    "S1": {
+      "pass_": true,
+      "tests_12_pass": true,
+      "detail": {
+        "PatchTST-Prob:TMP": {
+          "p_one_sided": 0.0,
+          "mean_diff": -0.1804679989526994,
+          "better": true,
+          "significant": true
+        },
+        "PatchTST-Prob:WSPD": {
+          "p_one_sided": 0.0,
+          "mean_diff": -0.0833339837663895,
+          "better": true,
+          "significant": true
+        },
+        "PatchTST-Prob:SLP": {
+          "p_one_sided": 0.0,
+          "mean_diff": -0.4526301238621794,
+          "better": true,
+          "significant": true
+        },
+        "G1-LocalGAT:TMP": {
+          "p_one_sided": 0.0,
+          "mean_diff": -0.1106569155715935,
+          "better": true,
+          "significant": true
+        },
+        "G1-LocalGAT:WSPD": {
+          "p_one_sided": 0.0,
+          "mean_diff": -0.0511913881967968,
+          "better": true,
+          "significant": true
+        },
+        "G1-LocalGAT:SLP": {
+          "p_one_sided": 0.0,
+          "mean_diff": -0.2727818663809351,
+          "better": true,
+          "significant": true
+        },
+        "M16-FreeSuper:TMP": {
+          "p_one_sided": 0.0,
+          "mean_diff": -0.0803690154349125,
+          "better": true,
+          "significant": true
+        },
+        "M16-FreeSuper:WSPD": {
+          "p_one_sided": 0.0,
+          "mean_diff": -0.0381195121960951,
+          "better": true,
+          "significant": true
+        },
+        "M16-FreeSuper:SLP": {
+          "p_one_sided": 0.0,
+          "mean_diff": -0.2127725934601833,
+          "better": true,
+          "significant": true
+        },
+        "GWNet-NoAdp:TMP": {
+          "p_one_sided": 0.0,
+          "mean_diff": -0.0912202935082609,
+          "better": true,
+          "significant": true
+        },
+        "GWNet-NoAdp:WSPD": {
+          "p_one_sided": 0.0,
+          "mean_diff": -0.0506642340085724,
+          "better": true,
+          "significant": true
+        },
+        "GWNet-NoAdp:SLP": {
+          "p_one_sided": 0.0,
+          "mean_diff": -0.2232834518216666,
+          "better": true,
+          "significant": true
+        }
+      },
+      "mem_GB": {
+        "M16-GeoSynSTG": 1.672,
+        "M25-GeoSynSTG": 1.679,
+        "G2-GlobalGeo": 1.908,
+        "GraphWaveNet-Prob": 4.599
+      },
+      "mem_ok": true,
+      "m25_detail": {
+        "PatchTST-Prob:TMP": {
+          "p_one_sided": 0.0,
+          "mean_diff": -0.184392454168739,
+          "better": true
+        },
+        "PatchTST-Prob:WSPD": {
+          "p_one_sided": 0.0,
+          "mean_diff": -0.0866311541667669,
+          "better": true
+        },
+        "PatchTST-Prob:SLP": {
+          "p_one_sided": 0.0,
+          "mean_diff": -0.4585507757489756,
+          "better": true
+        },
+        "G1-LocalGAT:TMP": {
+          "p_one_sided": 0.0,
+          "mean_diff": -0.1145813707876331,
+          "better": true
+        },
+        "G1-LocalGAT:WSPD": {
+          "p_one_sided": 0.0,
+          "mean_diff": -0.0544885585971742,
+          "better": true
+        },
+        "G1-LocalGAT:SLP": {
+          "p_one_sided": 0.0,
+          "mean_diff": -0.2787025182677314,
+          "better": true
+        },
+        "M16-FreeSuper:TMP": {
+          "p_one_sided": 0.0,
+          "mean_diff": -0.0842934706509521,
+          "better": true
+        },
+        "M16-FreeSuper:WSPD": {
+          "p_one_sided": 0.0,
+          "mean_diff": -0.0414166825964726,
+          "better": true
+        },
+        "M16-FreeSuper:SLP": {
+          "p_one_sided": 0.0,
+          "mean_diff": -0.2186932453469796,
+          "better": true
+        },
+        "GWNet-NoAdp:TMP": {
+          "p_one_sided": 0.0,
+          "mean_diff": -0.0951447487243005,
+          "better": true
+        },
+        "GWNet-NoAdp:WSPD": {
+          "p_one_sided": 0.0,
+          "mean_diff": -0.0539614044089498,
+          "better": true
+        },
+        "GWNet-NoAdp:SLP": {
+          "p_one_sided": 0.0,
+          "mean_diff": -0.2292041037084629,
+          "better": true
+        }
+      },
+      "note": "M16 对 4 个基线 × TMP/WSPD/SLP 全部 p<0.005 且训练峰值显存 < G2；M25 如实并列"
+    },
+    "S2": {
+      "pass_": true,
+      "tests_12_pass": true,
+      "detail": {
+        "EU-Full": {
+          "detail": {
+            "PatchTST-Prob:TMP": {
+              "p_one_sided": 0.0,
+              "mean_diff": -0.0780893115483425,
+              "better": true,
+              "significant": true
+            },
+            "PatchTST-Prob:WSPD": {
+              "p_one_sided": 0.0,
+              "mean_diff": -0.0623273496178216,
+              "better": true,
+              "significant": true
+            },
+            "PatchTST-Prob:SLP": {
+              "p_one_sided": 0.0,
+              "mean_diff": -0.3654868108441284,
+              "better": true,
+              "significant": true
+            },
+            "G1-LocalGAT:TMP": {
+              "p_one_sided": 0.0,
+              "mean_diff": -0.0412875314102873,
+              "better": true,
+              "significant": true
+            },
+            "G1-LocalGAT:WSPD": {
+              "p_one_sided": 0.0,
+              "mean_diff": -0.0319852260502002,
+              "better": true,
+              "significant": true
+            },
+            "G1-LocalGAT:SLP": {
+              "p_one_sided": 0.0,
+              "mean_diff": -0.1929265989972699,
+              "better": true,
+              "significant": true
+            },
+            "M16-FreeSuper:TMP": {
+              "p_one_sided": 0.0,
+              "mean_diff": -0.033089707882409,
+              "better": true,
+              "significant": true
+            },
+            "M16-FreeSuper:WSPD": {
+              "p_one_sided": 0.0,
+              "mean_diff": -0.0267535842911099,
+              "better": true,
+              "significant": true
+            },
+            "M16-FreeSuper:SLP": {
+              "p_one_sided": 0.0,
+              "mean_diff": -0.1485075389105371,
+              "better": true,
+              "significant": true
+            },
+            "GWNet-NoAdp:TMP": {
+              "p_one_sided": 0.0,
+              "mean_diff": -0.0369811731842039,
+              "better": true,
+              "significant": true
+            },
+            "GWNet-NoAdp:WSPD": {
+              "p_one_sided": 0.0,
+              "mean_diff": -0.036026771222889,
+              "better": true,
+              "significant": true
+            },
+            "GWNet-NoAdp:SLP": {
+              "p_one_sided": 0.0,
+              "mean_diff": -0.1842713219898978,
+              "better": true,
+              "significant": true
+            }
+          },
+          "coverage": {
+            "TMP": 0.9000037279308476,
+            "WSPD": 0.8997060752355717,
+            "WB": 0.8991718361155585,
+            "SLP": 0.8990589593152837
+          }
+        },
+        "EA-Full": {
+          "detail": {
+            "PatchTST-Prob:TMP": {
+              "p_one_sided": 0.0,
+              "mean_diff": -0.0615169020421913,
+              "better": true,
+              "significant": true
+            },
+            "PatchTST-Prob:WSPD": {
+              "p_one_sided": 0.0,
+              "mean_diff": -0.0213014453094302,
+              "better": true,
+              "significant": true
+            },
+            "PatchTST-Prob:SLP": {
+              "p_one_sided": 0.0,
+              "mean_diff": -0.2302699238880292,
+              "better": true,
+              "significant": true
+            },
+            "G1-LocalGAT:TMP": {
+              "p_one_sided": 0.0,
+              "mean_diff": -0.031379275256244,
+              "better": true,
+              "significant": true
+            },
+            "G1-LocalGAT:WSPD": {
+              "p_one_sided": 0.0,
+              "mean_diff": -0.0120262371596879,
+              "better": true,
+              "significant": true
+            },
+            "G1-LocalGAT:SLP": {
+              "p_one_sided": 0.0,
+              "mean_diff": -0.1552777241265755,
+              "better": true,
+              "significant": true
+            },
+            "M16-FreeSuper:TMP": {
+              "p_one_sided": 0.0,
+              "mean_diff": -0.0214719670076467,
+              "better": true,
+              "significant": true
+            },
+            "M16-FreeSuper:WSPD": {
+              "p_one_sided": 0.0,
+              "mean_diff": -0.0070932625894814,
+              "better": true,
+              "significant": true
+            },
+            "M16-FreeSuper:SLP": {
+              "p_one_sided": 0.0,
+              "mean_diff": -0.1012995270206734,
+              "better": true,
+              "significant": true
+            },
+            "GWNet-NoAdp:TMP": {
+              "p_one_sided": 0.0,
+              "mean_diff": -0.0275991403887886,
+              "better": true,
+              "significant": true
+            },
+            "GWNet-NoAdp:WSPD": {
+              "p_one_sided": 0.0,
+              "mean_diff": -0.014501529904522,
+              "better": true,
+              "significant": true
+            },
+            "GWNet-NoAdp:SLP": {
+              "p_one_sided": 0.0,
+              "mean_diff": -0.1604757434938498,
+              "better": true,
+              "significant": true
+            }
+          },
+          "coverage": {
+            "TMP": 0.9034250119068288,
+            "WSPD": 0.9014171549134627,
+            "WB": 0.9066237228339544,
+            "SLP": 0.9031288186299984
+          }
+        }
+      },
+      "note": "EU/EA 各 3 变量 × 4 基线全部 p<0.005、0 退化；24h ACI 覆盖 0.88-0.92"
+    },
+    "S3": {
+      "pass_": true,
+      "tests_12_pass": true,
+      "detail": {
+        "na_large:Cold-StartIDW:PatchTST-Prob": {
+          "p_one_sided": 0.0,
+          "better": true,
+          "significant": true
+        },
+        "na_large:Cold-StartIDW:G1-LocalGAT": {
+          "p_one_sided": 0.0,
+          "better": true,
+          "significant": true
+        },
+        "na_large:Cold-StartIDW:M16-FreeSuper": {
+          "p_one_sided": 0.0,
+          "better": true,
+          "significant": true
+        },
+        "na_large:Cold-StartIDW:GWNet-NoAdp": {
+          "p_one_sided": 0.0,
+          "better": true,
+          "significant": true
+        },
+        "na_large:Warm-Stats:PatchTST-Prob": {
+          "p_one_sided": 0.0,
+          "better": true,
+          "significant": true
+        },
+        "na_large:Warm-Stats:G1-LocalGAT": {
+          "p_one_sided": 0.0,
+          "better": true,
+          "significant": true
+        },
+        "na_large:Warm-Stats:M16-FreeSuper": {
+          "p_one_sided": 0.0,
+          "better": true,
+          "significant": true
+        },
+        "na_large:Warm-Stats:GWNet-NoAdp": {
+          "p_one_sided": 0.0,
+          "better": true,
+          "significant": true
+        },
+        "eu_full:Cold-StartIDW:PatchTST-Prob": {
+          "p_one_sided": 0.0,
+          "better": true,
+          "significant": true
+        },
+        "eu_full:Cold-StartIDW:G1-LocalGAT": {
+          "p_one_sided": 0.0,
+          "better": true,
+          "significant": true
+        },
+        "eu_full:Cold-StartIDW:M16-FreeSuper": {
+          "p_one_sided": 0.0,
+          "better": true,
+          "significant": true
+        },
+        "eu_full:Cold-StartIDW:GWNet-NoAdp": {
+          "p_one_sided": 0.0,
+          "better": true,
+          "significant": true
+        },
+        "eu_full:Warm-Stats:PatchTST-Prob": {
+          "p_one_sided": 0.0,
+          "better": true,
+          "significant": true
+        },
+        "eu_full:Warm-Stats:G1-LocalGAT": {
+          "p_one_sided": 0.0,
+          "better": true,
+          "significant": true
+        },
+        "eu_full:Warm-Stats:M16-FreeSuper": {
+          "p_one_sided": 0.0,
+          "better": true,
+          "significant": true
+        },
+        "eu_full:Warm-Stats:GWNet-NoAdp": {
+          "p_one_sided": 0.0,
+          "better": true,
+          "significant": true
+        }
+      },
+      "note": "Cold-Start IDW 口径下 M16 对 4 基线 TMP CRPS 全部显著（Warm 口径并列如实报告）"
+    },
+    "S4": {
+      "pass_": null,
+      "n_rows": 48,
+      "note": "跨洲零样本审计：如实报告，不作硬闸门"
+    }
+  },
+  "overall_pass": true
+}

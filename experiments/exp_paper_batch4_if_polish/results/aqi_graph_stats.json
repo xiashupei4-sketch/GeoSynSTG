@@ -1,0 +1,13 @@
+{
+  "n_nodes": 326,
+  "n_directed_edges": 2609,
+  "n_undirected_pairs": 1730,
+  "indegree_min": 1,
+  "indegree_max": 17,
+  "dist_km": {
+    "min": 0.012530620209872723,
+    "median": 24.816429138183594,
+    "p90": 73.1717758178711,
+    "max": 191.92185974121094
+  }
+}

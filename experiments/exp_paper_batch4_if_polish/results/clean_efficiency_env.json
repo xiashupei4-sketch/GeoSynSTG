@@ -1,0 +1,14 @@
+{
+ "timestamp": "2026-12-06 00:26:02",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "driver": "610.88",
+ "utilization_pct": 1.0,
+ "utilization_min": 1.0,
+ "utilization_max": 15.0,
+ "memory_used_mib": 1206.0,
+ "memory_total_mib": 49140.0,
+ "torch_version": "2.6.0+cu124",
+ "cuda_version": "12.4",
+ "device_name": "NVIDIA GeForce RTX 4090",
+ "python": "3.10.6"
+}

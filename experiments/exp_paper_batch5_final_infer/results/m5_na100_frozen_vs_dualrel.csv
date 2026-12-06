@@ -1,0 +1,4 @@
+﻿compare,variable,subset,block,inference_unit,mean_diff,rel_diff,ci_lo,ci_hi,n_ge0,p_one_sided,p_two_sided,n,n_seeds_win,n_seeds
+Frozen +Rel - GeoSynSTG(DualRel),TMP,Random30-Healthy70,14,snapshot_blocks_conditioned_on_3_trained_seeds,-0.004233544023689574,-0.0033535085254735053,-0.007253628128824405,-0.0009188271925734687,17,0.0085,0.017,2000,1,3
+Frozen +Rel - GeoSynSTG(DualRel),WSPD,Random30-Healthy70,14,snapshot_blocks_conditioned_on_3_trained_seeds,-0.0008620546805317497,-0.0009405506588717614,-0.002135402544246579,0.0004740323763766004,213,0.1065,0.213,2000,1,3
+Frozen +Rel - GeoSynSTG(DualRel),SLP,Random30-Healthy70,14,snapshot_blocks_conditioned_on_3_trained_seeds,-0.01148265546912832,-0.009496470257918952,-0.01891691256442621,-0.0032910843960110743,4,0.002,0.004,2000,2,3

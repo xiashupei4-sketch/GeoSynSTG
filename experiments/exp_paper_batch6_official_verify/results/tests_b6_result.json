@@ -1,0 +1,42 @@
+[
+  {
+    "name": "T1",
+    "pass_": true,
+    "detail": "旧资产 26 项哈希前后一致=True；S2T commit=2f028c2247 W5K commit=2a5f1a2f34"
+  },
+  {
+    "name": "T2",
+    "pass_": true,
+    "detail": "S2T input/pred Δ=0.0e+00/0.0e+00；PatchTST input/pred Δ=0.0e+00/0.0e+00（要求逐比特 0）"
+  },
+  {
+    "name": "T3",
+    "pass_": true,
+    "detail": "参数量 25893079==25893079；rel≡1 恒等最大偏差=0.0e+00"
+  },
+  {
+    "name": "T4",
+    "pass_": true,
+    "detail": "Random30 Δ=0.0e+00；Regional-West Δ=0.0e+00（要求逐比特 0）"
+  },
+  {
+    "name": "T5",
+    "pass_": true,
+    "detail": "10 掩码与 Batch4 哈希一致=True；拓扑合法=True；健康站历史Δ=0.0e+00；未来标签Δ=0.0e+00/0.0e+00；断报窗 LOCF 精确=True"
+  },
+  {
+    "name": "T6",
+    "pass_": true,
+    "detail": "Property 1 理论闭合式最大偏差=1.85e-08（<1e-5）"
+  },
+  {
+    "name": "T7",
+    "pass_": true,
+    "detail": "历史锚点 max|Δ|=3.90e-04(<5e-04)=True；同子集 Clean 分母一致=True；主表无 NaN=True"
+  },
+  {
+    "name": "T8",
+    "pass_": true,
+    "detail": "eval 确定性 Δ=0.0e+00/0.0e+00；曲线有限且不发散=True；检查点 16 份齐全=True"
+  }
+]

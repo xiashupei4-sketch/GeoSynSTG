@@ -1,0 +1,152 @@
+{
+ "norel_42.pt": {
+  "path": "experiments/exp_paper_batch1_5/checkpoints/norel_42.pt",
+  "size": 2255021,
+  "mtime": 1796366649.3034751
+ },
+ "norel_102.pt": {
+  "path": "experiments/exp_paper_batch1_5/checkpoints/norel_102.pt",
+  "size": 2255021,
+  "mtime": 1796367280.35701
+ },
+ "norel_202.pt": {
+  "path": "experiments/exp_paper_batch1_5/checkpoints/norel_202.pt",
+  "size": 2255021,
+  "mtime": 1796367417.1644154
+ },
+ "locrel_42.pt": {
+  "path": "experiments/exp_paper_batch1_5/checkpoints/locrel_42.pt",
+  "size": 2255021,
+  "mtime": 1796367561.7974076
+ },
+ "locrel_102.pt": {
+  "path": "experiments/exp_paper_batch1_5/checkpoints/locrel_102.pt",
+  "size": 2255021,
+  "mtime": 1796367705.7039044
+ },
+ "locrel_202.pt": {
+  "path": "experiments/exp_paper_batch1_5/checkpoints/locrel_202.pt",
+  "size": 2255021,
+  "mtime": 1796367849.5458446
+ },
+ "synrel_42.pt": {
+  "path": "experiments/exp_paper_batch1_5/checkpoints/synrel_42.pt",
+  "size": 2255021,
+  "mtime": 1796367993.6353207
+ },
+ "synrel_102.pt": {
+  "path": "experiments/exp_paper_batch1_5/checkpoints/synrel_102.pt",
+  "size": 2255021,
+  "mtime": 1796368132.419851
+ },
+ "synrel_202.pt": {
+  "path": "experiments/exp_paper_batch1_5/checkpoints/synrel_202.pt",
+  "size": 2255021,
+  "mtime": 1796368258.2773213
+ },
+ "dualrel_42.pt": {
+  "path": "experiments/exp_paper_main_baselines/checkpoints/syn_42.pt",
+  "size": 2255021,
+  "mtime": 1796349996.9441838
+ },
+ "dualrel_102.pt": {
+  "path": "experiments/exp_paper_main_baselines/checkpoints/syn_102.pt",
+  "size": 2255021,
+  "mtime": 1796350082.1041832
+ },
+ "dualrel_202.pt": {
+  "path": "experiments/exp_paper_main_baselines/checkpoints/syn_202.pt",
+  "size": 2255021,
+  "mtime": 1796350168.78995
+ },
+ "s2t_42.pt": {
+  "path": "experiments/exp_paper_batch1_5/checkpoints/s2t_42.pt",
+  "size": 2415539,
+  "mtime": 1796368431.5371857
+ },
+ "s2t_102.pt": {
+  "path": "experiments/exp_paper_batch1_5/checkpoints/s2t_102.pt",
+  "size": 2415539,
+  "mtime": 1796368612.63685
+ },
+ "s2t_202.pt": {
+  "path": "experiments/exp_paper_batch1_5/checkpoints/s2t_202.pt",
+  "size": 2415539,
+  "mtime": 1796368786.7155278
+ },
+ "s2t_rel_42.pt": {
+  "path": "experiments/exp_paper_batch3_wrapup/checkpoints/plugplay/s2t_rel_42.pt",
+  "size": 2415539,
+  "mtime": 1796399075.9054818
+ },
+ "s2t_rel_102.pt": {
+  "path": "experiments/exp_paper_batch3_wrapup/checkpoints/plugplay/s2t_rel_102.pt",
+  "size": 2415539,
+  "mtime": 1796399258.49797
+ },
+ "s2t_rel_202.pt": {
+  "path": "experiments/exp_paper_batch3_wrapup/checkpoints/plugplay/s2t_rel_202.pt",
+  "size": 2415539,
+  "mtime": 1796399442.2888918
+ },
+ "gwnet_42.pt": {
+  "path": "experiments/exp_paper_main_baselines/checkpoints/gwnet_42.pt",
+  "size": 2245083,
+  "mtime": 1796316518.9106152
+ },
+ "gwnet_102.pt": {
+  "path": "experiments/exp_paper_main_baselines/checkpoints/gwnet_102.pt",
+  "size": 2245083,
+  "mtime": 1796316672.642158
+ },
+ "gwnet_202.pt": {
+  "path": "experiments/exp_paper_main_baselines/checkpoints/gwnet_202.pt",
+  "size": 2245083,
+  "mtime": 1796316825.622968
+ },
+ "gwnet_rel_42.pt": {
+  "path": "experiments/exp_paper_batch3_wrapup/checkpoints/plugplay/gwnet_rel_42.pt",
+  "size": 2245083,
+  "mtime": 1796399655.9600675
+ },
+ "gwnet_rel_102.pt": {
+  "path": "experiments/exp_paper_batch3_wrapup/checkpoints/plugplay/gwnet_rel_102.pt",
+  "size": 2245083,
+  "mtime": 1796399811.9237146
+ },
+ "gwnet_rel_202.pt": {
+  "path": "experiments/exp_paper_batch3_wrapup/checkpoints/plugplay/gwnet_rel_202.pt",
+  "size": 2245083,
+  "mtime": 1796399964.068777
+ },
+ "hdtts_42.pt": {
+  "path": "experiments/exp_paper_batch1_5/checkpoints/hdtts_42.pt",
+  "size": 2100125,
+  "mtime": 1796368916.669896
+ },
+ "hdtts_102.pt": {
+  "path": "experiments/exp_paper_batch1_5/checkpoints/hdtts_102.pt",
+  "size": 2100125,
+  "mtime": 1796369050.547895
+ },
+ "hdtts_202.pt": {
+  "path": "experiments/exp_paper_batch1_5/checkpoints/hdtts_202.pt",
+  "size": 2100125,
+  "mtime": 1796369196.2278683
+ },
+ "patchtst_42.pt": {
+  "path": "experiments/exp_paper_main_baselines/checkpoints/patchtst_42.pt",
+  "size": 1989490,
+  "mtime": 1796311816.0556693
+ },
+ "patchtst_102.pt": {
+  "path": "experiments/exp_paper_main_baselines/checkpoints/patchtst_102.pt",
+  "size": 1989490,
+  "mtime": 1796311883.372193
+ },
+ "patchtst_202.pt": {
+  "path": "experiments/exp_paper_main_baselines/checkpoints/patchtst_202.pt",
+  "size": 1989490,
+  "mtime": 1796311950.9621942
+ }
+}

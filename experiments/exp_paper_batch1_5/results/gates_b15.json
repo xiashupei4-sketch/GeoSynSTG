@@ -1,0 +1,188 @@
+{
+  "gates": {
+    "P1": {
+      "pass_": true,
+      "tests_10": true,
+      "batch1_intact": true
+    },
+    "P2": {
+      "pass_": false,
+      "remote": true,
+      "onehop": false,
+      "best_healthy_all": "GeoSynSTG(DualRel)",
+      "detail": {
+        "remote:TMP": {
+          "dual": 0.01908510113183981,
+          "syn": 0.02003651632983594,
+          "norel": 0.04758439901754952,
+          "loc": 0.061423759910286035,
+          "ok": true,
+          "sig": {
+            "GeoSynSTG(DualRel)<STG-NoRel": {
+              "mean": -0.056018368859832586,
+              "p": 0.0
+            },
+            "GeoSynSTG(DualRel)<STG-LocRel-Only": {
+              "mean": -0.07757681282059964,
+              "p": 0.0
+            },
+            "STG-SynRel-Only<STG-NoRel": {
+              "mean": -0.05488759191836644,
+              "p": 0.0
+            },
+            "STG-SynRel-Only<STG-LocRel-Only": {
+              "mean": -0.0764460358791335,
+              "p": 0.0
+            }
+          }
+        },
+        "1hop:TMP": {
+          "dual": 0.1889808979359031,
+          "loc": 0.30057791072711293,
+          "norel": 0.32343061419119823,
+          "syn": 0.2784188842848945,
+          "ok": false,
+          "sig": {
+            "GeoSynSTG(DualRel)<STG-NoRel": {
+              "mean": -0.19140823273996393,
+              "p": 0.0
+            },
+            "GeoSynSTG(DualRel)<STG-SynRel-Only": {
+              "mean": -0.17087068572529515,
+              "p": 0.0
+            },
+            "STG-LocRel-Only<STG-NoRel": {
+              "mean": 0.06024114286273902,
+              "p": 1.0
+            },
+            "STG-LocRel-Only<STG-SynRel-Only": {
+              "mean": 0.08077868987740777,
+              "p": 1.0
+            }
+          }
+        },
+        "remote:SLP": {
+          "dual": 0.05095079343149855,
+          "syn": 0.04893830407843902,
+          "norel": 0.17331867350182417,
+          "loc": 0.16643229761172496,
+          "ok": true,
+          "sig": {
+            "GeoSynSTG(DualRel)<STG-NoRel": {
+              "mean": -0.1503540322173982,
+              "p": 0.0
+            },
+            "GeoSynSTG(DualRel)<STG-LocRel-Only": {
+              "mean": -0.11626423979552421,
+              "p": 0.0
+            },
+            "STG-SynRel-Only<STG-NoRel": {
+              "mean": -0.16041155160089657,
+              "p": 0.0
+            },
+            "STG-SynRel-Only<STG-LocRel-Only": {
+              "mean": -0.12632175917902258,
+              "p": 0.0
+            }
+          }
+        },
+        "1hop:SLP": {
+          "dual": 0.33190239171070157,
+          "loc": 0.5947376107510995,
+          "norel": 0.6246515325478337,
+          "syn": 0.43329869791089193,
+          "ok": false,
+          "sig": {
+            "GeoSynSTG(DualRel)<STG-NoRel": {
+              "mean": -0.4009645760064904,
+              "p": 0.0
+            },
+            "GeoSynSTG(DualRel)<STG-SynRel-Only": {
+              "mean": -0.1691740155538447,
+              "p": 0.0
+            },
+            "STG-LocRel-Only<STG-NoRel": {
+              "mean": 0.007571193711521787,
+              "p": 0.6765
+            },
+            "STG-LocRel-Only<STG-SynRel-Only": {
+              "mean": 0.2393617541641675,
+              "p": 1.0
+            }
+          }
+        }
+      }
+    },
+    "P3": {
+      "pass_": true,
+      "near_parity_vars": 4,
+      "detail": {
+        "S2Transformer-Prob:TMP": {
+          "p_one_sided": 0.0,
+          "better": true,
+          "win": true
+        },
+        "S2Transformer-Prob:WSPD": {
+          "p_one_sided": 0.0,
+          "better": true,
+          "win": true
+        },
+        "S2Transformer-Prob:WB": {
+          "p_one_sided": 0.0,
+          "better": true,
+          "win": true
+        },
+        "S2Transformer-Prob:SLP": {
+          "p_one_sided": 0.0,
+          "better": true,
+          "win": true
+        },
+        "S2Transformer-Prob:clean_wins": 4,
+        "HD-TTS-Prob:TMP": {
+          "p_one_sided": 0.0,
+          "better": true,
+          "win": true
+        },
+        "HD-TTS-Prob:WSPD": {
+          "p_one_sided": 0.0,
+          "better": true,
+          "win": true
+        },
+        "HD-TTS-Prob:WB": {
+          "p_one_sided": 0.0,
+          "better": true,
+          "win": true
+        },
+        "HD-TTS-Prob:SLP": {
+          "p_one_sided": 0.0,
+          "better": true,
+          "win": true
+        },
+        "HD-TTS-Prob:clean_wins": 4,
+        "PhysicsFormer-Prob:TMP": {
+          "p_one_sided": 0.0,
+          "better": true,
+          "win": true
+        },
+        "PhysicsFormer-Prob:WSPD": {
+          "p_one_sided": 0.0,
+          "better": true,
+          "win": true
+        },
+        "PhysicsFormer-Prob:WB": {
+          "p_one_sided": 0.0,
+          "better": true,
+          "win": true
+        },
+        "PhysicsFormer-Prob:SLP": {
+          "p_one_sided": 0.0,
+          "better": true,
+          "win": true
+        },
+        "PhysicsFormer-Prob:clean_wins": 4
+      },
+      "note": "如实报告胜负；判据=4 变量中至少 2 个与最强新基线差距<=0.01"
+    }
+  },
+  "overall_pass": false
+}

@@ -1,0 +1,29 @@
+{
+  "note": "Official repositories are not redistributed. run_reproduce.py clones them shallowly at the locked commits (or use --s2t-repo / --w5k-repo for an offline mirror).",
+  "repositories": {
+    "S2Transformer": {
+      "url": "https://github.com/hongyichenhitsz/S2Transformer.git",
+      "commit": "2f028c2247fffdade87fa3ec993461d82a4fcb5a",
+      "files": {
+        "models/S2Transformer.py": "d3a979248c43c7328e18791d9f669f9d3f150b4732080175afb595bf5b9fedaa",
+        "models/Attention.py": "5d6da1ca8d39ca79e153c727c2b890fe12649edaf8095fc404b63b8dfc1a53d3",
+        "utils/graph_algo.py": "e534fbb8d1fbfaf4a17cedd5b0e18393d17bad51ef413201afbb7fef20b8667f",
+        "data_provider/data_loader.py": "97daead0c625717eca538d828459365454619fdee52219067b83687ee8d993d9",
+        "exp/exp_main.py": "cbac90befe65d29aae81dd9b91f40d059e3f949f202d4a28c2f2b745c80a761c",
+        "dataset/embedded_lonlat.npy": "0bee2b33eed119be65a404ee6a9b3463df4a336981ad1073148c3457b8513f91"
+      }
+    },
+    "WEATHER-5K": {
+      "url": "https://github.com/taohan10200/WEATHER-5K.git",
+      "commit": "2a5f1a2f34aba98bb2c10298cdfff6c055a56cf8",
+      "files": {
+        "models/PatchTST.py": "c86d838011569bc7dfaa5dd04d0f01827606ef66e888b667a948f1518b3d0015",
+        "layers/Transformer_EncDec.py": "031b26a6ed774442bfb4cf316d4a605f7642cd652a4c2b82f5e3d1fcdc47b098",
+        "layers/SelfAttention_Family.py": "0dc5b7b0c25d1f28381cd2b0083a4a3fea23ad2cc49afe78f21c6348adc82e00",
+        "layers/Embed.py": "0a29593e3796b5a3798bd3d37c1150fc2256c559abdee36e83eecd1a05787247",
+        "run.py": "45e7f59145a190faf2e511b2ad0154365ebd0520a474b07587808ff419294941",
+        "scripts/weather-5k/PatchTST.sh": "281674494a8ac1d2470095dfb066e38ae955d99cac4995bdd0e8bdb1a905884a"
+      }
+    }
+  }
+}

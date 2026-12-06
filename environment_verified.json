@@ -1,0 +1,31 @@
+{
+  "paper_environment": {
+    "python": "3.10.9",
+    "torch": "2.7.1+cu118",
+    "cuda": "11.8",
+    "cuda_available": true,
+    "gpu": "NVIDIA GeForce RTX 4090",
+    "gpu_memory_mib": 49140,
+    "driver": "610.88",
+    "numpy": "1.26.4",
+    "pandas": "2.3.3",
+    "scipy": "1.15.3",
+    "matplotlib": "3.10.9",
+    "scikit_learn": "1.7.2",
+    "h5py": "3.16.0",
+    "pytables": "3.10.1",
+    "os": "Windows 10 (10.0.22000)",
+    "cpu_count": 120
+  },
+  "release_verification_environment": {
+    "python": "3.10.9",
+    "torch": "2.7.1+cu118",
+    "cuda": "11.8",
+    "cuda_available": true,
+    "gpu": "NVIDIA GeForce RTX 4090",
+    "numpy": "1.26.4",
+    "pandas": "2.3.3",
+    "os": "Windows",
+    "note": "Same software stack as the paper; used for checks A-D of the release audit."
+  }
+}

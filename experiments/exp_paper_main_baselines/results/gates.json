@@ -1,0 +1,313 @@
+{
+  "gates": {
+    "M1": {
+      "pass_": true,
+      "tests_11_pass": true,
+      "prev_crps": {
+        "TMP": 1.2531,
+        "WSPD": 0.916,
+        "SLP": 1.1853
+      },
+      "crps_now": {
+        "TMP": 1.2365140413825155,
+        "WSPD": 0.9121399721361184,
+        "SLP": 1.173386364404046
+      },
+      "diff": {
+        "TMP": -0.016585958617484575,
+        "WSPD": -0.003860027863881621,
+        "SLP": -0.01191363559595393
+      },
+      "nonregression": true,
+      "note": "架构已按诊断升级为 LastSkip+LocRel 完全体，故此处为“相对 v2 非退化”校验"
+    },
+    "M2": {
+      "pass_": true,
+      "beats_classic_4x4": true,
+      "detail_classic": {
+        "LSTM-Prob:TMP": {
+          "p_one_sided": 0.0,
+          "mean_diff": -0.20494254883032392,
+          "better": true,
+          "significant": true
+        },
+        "LSTM-Prob:WSPD": {
+          "p_one_sided": 0.0,
+          "mean_diff": -0.08280351088629818,
+          "better": true,
+          "significant": true
+        },
+        "LSTM-Prob:WB": {
+          "p_one_sided": 0.0,
+          "mean_diff": -0.22383221709984263,
+          "better": true,
+          "significant": true
+        },
+        "LSTM-Prob:SLP": {
+          "p_one_sided": 0.0,
+          "mean_diff": -0.3719027052698092,
+          "better": true,
+          "significant": true
+        },
+        "PatchTST-Prob:TMP": {
+          "p_one_sided": 0.0,
+          "mean_diff": -0.1742784058663595,
+          "better": true,
+          "significant": true
+        },
+        "PatchTST-Prob:WSPD": {
+          "p_one_sided": 0.0,
+          "mean_diff": -0.07610024234182104,
+          "better": true,
+          "significant": true
+        },
+        "PatchTST-Prob:WB": {
+          "p_one_sided": 0.0,
+          "mean_diff": -0.21232907801579876,
+          "better": true,
+          "significant": true
+        },
+        "PatchTST-Prob:SLP": {
+          "p_one_sided": 0.0,
+          "mean_diff": -0.358816102559225,
+          "better": true,
+          "significant": true
+        },
+        "TimeMixer-Prob:TMP": {
+          "p_one_sided": 0.0,
+          "mean_diff": -0.2136760143229632,
+          "better": true,
+          "significant": true
+        },
+        "TimeMixer-Prob:WSPD": {
+          "p_one_sided": 0.0,
+          "mean_diff": -0.08989147325238431,
+          "better": true,
+          "significant": true
+        },
+        "TimeMixer-Prob:WB": {
+          "p_one_sided": 0.0,
+          "mean_diff": -0.24394474818434353,
+          "better": true,
+          "significant": true
+        },
+        "TimeMixer-Prob:SLP": {
+          "p_one_sided": 0.0,
+          "mean_diff": -0.42102927365324844,
+          "better": true,
+          "significant": true
+        },
+        "STGCN-Prob:TMP": {
+          "p_one_sided": 0.0,
+          "mean_diff": -0.08983809374330834,
+          "better": true,
+          "significant": true
+        },
+        "STGCN-Prob:WSPD": {
+          "p_one_sided": 0.0,
+          "mean_diff": -0.039837168170871795,
+          "better": true,
+          "significant": true
+        },
+        "STGCN-Prob:WB": {
+          "p_one_sided": 0.0,
+          "mean_diff": -0.09261302554381577,
+          "better": true,
+          "significant": true
+        },
+        "STGCN-Prob:SLP": {
+          "p_one_sided": 0.0,
+          "mean_diff": -0.16442409651064796,
+          "better": true,
+          "significant": true
+        }
+      },
+      "detail_spatial": {
+        "iTransformer-Prob:TMP": {
+          "p_one_sided": 0.0,
+          "mean_diff": -0.12576487701754083,
+          "win": true
+        },
+        "iTransformer-Prob:WSPD": {
+          "p_one_sided": 0.0,
+          "mean_diff": -0.03854856770846563,
+          "win": true
+        },
+        "iTransformer-Prob:WB": {
+          "p_one_sided": 0.0,
+          "mean_diff": -0.12649210827218366,
+          "win": true
+        },
+        "iTransformer-Prob:SLP": {
+          "p_one_sided": 0.0,
+          "mean_diff": -0.22042646751002132,
+          "win": true
+        },
+        "GraphWaveNet-Prob:TMP": {
+          "p_one_sided": 1.0,
+          "mean_diff": 0.020603941245081442,
+          "win": false
+        },
+        "GraphWaveNet-Prob:WSPD": {
+          "p_one_sided": 0.0005,
+          "mean_diff": -0.00467223859283024,
+          "win": true
+        },
+        "GraphWaveNet-Prob:WB": {
+          "p_one_sided": 0.981,
+          "mean_diff": 0.005367746878121274,
+          "win": false
+        },
+        "GraphWaveNet-Prob:SLP": {
+          "p_one_sided": 1.0,
+          "mean_diff": 0.03264190048257584,
+          "win": false
+        },
+        "GWNet-NoAdp:TMP": {
+          "p_one_sided": 0.0,
+          "mean_diff": -0.06628583590932807,
+          "win": true
+        },
+        "GWNet-NoAdp:WSPD": {
+          "p_one_sided": 0.0,
+          "mean_diff": -0.036445526880078585,
+          "win": true
+        },
+        "GWNet-NoAdp:WB": {
+          "p_one_sided": 0.0,
+          "mean_diff": -0.07272753796788485,
+          "win": true
+        },
+        "GWNet-NoAdp:SLP": {
+          "p_one_sided": 0.0,
+          "mean_diff": -0.12857346263101277,
+          "win": true
+        },
+        "Corrformer-Prob:TMP": {
+          "p_one_sided": 0.0,
+          "mean_diff": -0.04900386795583846,
+          "win": true
+        },
+        "Corrformer-Prob:WSPD": {
+          "p_one_sided": 0.0,
+          "mean_diff": -0.024766012492831474,
+          "win": true
+        },
+        "Corrformer-Prob:WB": {
+          "p_one_sided": 0.0,
+          "mean_diff": -0.05649193935574093,
+          "win": true
+        },
+        "Corrformer-Prob:SLP": {
+          "p_one_sided": 0.0,
+          "mean_diff": -0.10694549543107323,
+          "win": true
+        },
+        "S2Transformer-Prob:TMP": {
+          "p_one_sided": 0.0,
+          "mean_diff": -0.07887491912260704,
+          "win": true
+        },
+        "S2Transformer-Prob:WSPD": {
+          "p_one_sided": 0.0,
+          "mean_diff": -0.030255875203422666,
+          "win": true
+        },
+        "S2Transformer-Prob:WB": {
+          "p_one_sided": 0.0,
+          "mean_diff": -0.08422539388923951,
+          "win": true
+        },
+        "S2Transformer-Prob:SLP": {
+          "p_one_sided": 0.0,
+          "mean_diff": -0.137328601969761,
+          "win": true
+        }
+      },
+      "note": "对最强空间基线的全部胜负与 p 值如实报告，不粉饰"
+    },
+    "M3": {
+      "pass_": true,
+      "ViolRate": 0.0,
+      "coverage": {
+        "TMP": 0.9002518832770824,
+        "WSPD": 0.9000599834152198,
+        "WB": 0.8998293758270783,
+        "SLP": 0.8996635630312388
+      },
+      "exante": {
+        "TMP": 0.8986577353386304,
+        "WSPD": 0.9053499094453924,
+        "WB": 0.9132267623026825,
+        "SLP": 0.894783682823633
+      },
+      "norm_fixed_winkler_mean": {
+        "GeoSynSTG": 1.6088595706367146,
+        "PatchTST-Prob": 1.8809395568325709,
+        "LSTM-Prob": 1.888822217166112,
+        "iTransformer-Prob": 1.7472584335858408,
+        "TimeMixer-Prob": 1.927941970170689,
+        "STGCN-Prob": 1.7279870495514151,
+        "GraphWaveNet-Prob": 1.5905159408071747,
+        "GWNet-NoAdp": 1.7172894567623924,
+        "Corrformer-Prob": 1.6732323579540216,
+        "S2Transformer-Prob": 1.6963663628911363
+      },
+      "norm_winkler_rank": 2,
+      "outage_degradation": {
+        "All-100:TMP": {
+          "stg_crps": 1.6308049576881825,
+          "rank_all10": 1,
+          "ok": true
+        },
+        "All-100:WSPD": {
+          "stg_crps": 0.9588629796864206,
+          "rank_all10": 1,
+          "ok": true
+        },
+        "All-100:SLP": {
+          "stg_crps": 1.5772849286652177,
+          "rank_all10": 1,
+          "ok": true
+        },
+        "Outage-30:TMP": {
+          "stg_crps": 2.4891805415811397,
+          "rank_all10": 2,
+          "ok": true
+        },
+        "Outage-30:WSPD": {
+          "stg_crps": 1.0571501252149913,
+          "rank_all10": 1,
+          "ok": true
+        },
+        "Outage-30:SLP": {
+          "stg_crps": 2.434570359018,
+          "rank_all10": 2,
+          "ok": true
+        },
+        "Healthy-70:TMP": {
+          "stg": 1.4955926654736653,
+          "spatial_mean": 7.502748725774361,
+          "n_spatial_baselines": 6,
+          "ok": true
+        },
+        "Healthy-70:WSPD": {
+          "stg": 0.6840183170566642,
+          "spatial_mean": 1.5314994087395073,
+          "n_spatial_baselines": 6,
+          "ok": true
+        },
+        "Healthy-70:SLP": {
+          "stg": 2.1973875080818277,
+          "spatial_mean": 8.794236862383777,
+          "n_spatial_baselines": 6,
+          "ok": true
+        }
+      },
+      "criteria": "All-100/Outage-30: CRPS 排名<=3（全部 10 个神经模型）；Healthy-70: ΔCRPS% <= 含跨站耦合基线均值（单站模型豁免、不参与均值）",
+      "gate_stats_path": "results/gate_stats.csv",
+      "geo_params_path": "results/geo_params.csv"
+    }
+  },
+  "overall_pass": true
+}

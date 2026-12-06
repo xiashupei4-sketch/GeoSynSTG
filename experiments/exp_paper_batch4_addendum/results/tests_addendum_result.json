@@ -1,0 +1,69 @@
+{
+  "T1": {
+    "status": "PASS",
+    "n_assets": 118,
+    "diff": [],
+    "note": "运行前后旧资产哈希逐项一致"
+  },
+  "T2": {
+    "status": "PASS",
+    "detail": {
+      "42": {
+        "norel_params": 550204,
+        "frozen_params": 550204,
+        "dualrel_params": 550204,
+        "same_file": true
+      },
+      "102": {
+        "norel_params": 550204,
+        "frozen_params": 550204,
+        "dualrel_params": 550204,
+        "same_file": true
+      },
+      "202": {
+        "norel_params": 550204,
+        "frozen_params": 550204,
+        "dualrel_params": 550204,
+        "same_file": true
+      }
+    }
+  },
+  "T3": {
+    "status": "PASS",
+    "n_masks": 11,
+    "n_distinct": 11,
+    "h_te_consistent": true
+  },
+  "T4": {
+    "status": "PASS",
+    "future_identical": true,
+    "healthy_input_identical": true,
+    "stress_frozen_ok": true,
+    "stress_mask_zero": true,
+    "stress_rel_zero": true
+  },
+  "T5": {
+    "status": "PASS",
+    "mask_mismatch": 0,
+    "obs_maxabsdiff": 0.0,
+    "anchor_4964": true,
+    "denominator_8764800": true
+  },
+  "T6": {
+    "status": "PASS",
+    "poison_invariant": true,
+    "rel_invariant": true,
+    "unaffected_equal": true,
+    "boundary_keep_zero_drop_positive": true,
+    "n_affected_snapshots": 1,
+    "n_snapshots": 4
+  },
+  "T7": {
+    "status": "PASS",
+    "crps_nonneg": true,
+    "cell_a": 1.0,
+    "cell_b": 1.0,
+    "zero_denominator": 0.0,
+    "diff_sign_note": "D=stress-clean 为正表示退化"
+  }
+}

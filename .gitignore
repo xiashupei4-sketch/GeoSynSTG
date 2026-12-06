@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# Raw data and derived caches (never redistributed)
+data/
+cache/
+experiments/*/cache/
+experiments/*/data/
+*.nc
+*.npz
+*.npy
+*.h5
+*.hdf5
+*.zip
+
+# Official third-party source mirrors (cloned from vendor_lock.json, never committed)
+vendor/
+experiments/*/vendor/
+
+# Weights (hosted in GeoSynSTG-EAAI-Checkpoints / GitHub Releases)
+checkpoints/
+experiments/*/checkpoints/
+*.pt
+*.pth
+*.ckpt
+
+# Run outputs that are not part of the archived release
+*_console.txt
+train_log*.txt
+eval_log*.txt
+run_*_log.txt
+*.log
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

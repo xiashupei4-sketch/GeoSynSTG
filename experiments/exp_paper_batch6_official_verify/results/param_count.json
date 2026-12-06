@@ -1,0 +1,11 @@
+{
+  "OfficialS2T-Original": 25893079,
+  "OfficialS2T-Frozen0.05": 25893079,
+  "OfficialS2T-Frozen1e-6": 25893079,
+  "OfficialPatchTST": 6387736,
+  "GeoSynSTG(DualRel)": 550204,
+  "STG-NoRel": 550204,
+  "S2Transformer-Prob": 590715,
+  "PatchTST-Prob": 492784,
+  "GraphWaveNet-Prob": 553088
+}

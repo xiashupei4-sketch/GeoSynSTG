@@ -1,0 +1,14 @@
+{
+ "time": "2026-12-06T02:36:44",
+ "platform": "Windows-10-10.0.22000-SP0",
+ "machine": "AMD64",
+ "python": "3.10.9",
+ "numpy": "1.26.4",
+ "pandas": "2.3.3",
+ "torch": "2.7.1+cu118",
+ "cuda_available": true,
+ "cuda": "11.8",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "cpu_count": 120,
+ "total_runtime_s": 93.77725648880005
+}

@@ -1,0 +1,115 @@
+{
+  "B4-G1": {
+    "pass_": true,
+    "tests_10": true,
+    "old_ckpt_intact": true,
+    "note": "T1–T10 全 PASS 且 Batch1/1.5/3 共 30 个旧权重 size+mtime 零改动"
+  },
+  "B4-G2": {
+    "pass_": false,
+    "detail": {
+      "regional_1hop": {
+        "TMP": {
+          "I_mean": -0.0665553882718086,
+          "ci_lo": -0.0814027488231659,
+          "ci_hi": -0.0513377971947193,
+          "p_le0": 1.0,
+          "seeds_neg": 1,
+          "seeds_total": 3,
+          "ci_strict_neg": true,
+          "seeds_all_neg": false
+        },
+        "WSPD": {
+          "I_mean": -0.0051983641460537,
+          "ci_lo": -0.0090630734339356,
+          "ci_hi": -0.0010730269132182,
+          "p_le0": 0.9900049975012494,
+          "seeds_neg": 1,
+          "seeds_total": 3,
+          "ci_strict_neg": true,
+          "seeds_all_neg": false
+        },
+        "SLP": {
+          "I_mean": -0.0711518973112106,
+          "ci_lo": -0.1016585007309913,
+          "ci_hi": -0.041293304413557,
+          "p_le0": 1.0,
+          "seeds_neg": 2,
+          "seeds_total": 3,
+          "ci_strict_neg": true,
+          "seeds_all_neg": false
+        }
+      }
+    },
+    "note": "如实审计 NA-100 交互 CI、时长×比例灵敏度与零样本插拔；TMP 1-Hop 负交互 95%CI 严格<0 且 3/3 同向"
+  },
+  "B4-G3": {
+    "pass_": false,
+    "detail": {
+      "pairs": {
+        "S2Transformer+Rel-S2Transformer-Prob": {
+          "random30_deg_diff": -0.00013067004329059273,
+          "random30_deg_p_reduction": 0.0004997501249375312,
+          "random30_deg_ci": [
+            -0.0001992095161428627,
+            -6.819833414188758e-05
+          ],
+          "random30_raw_diff": -0.00014442301471717656,
+          "random30_raw_p_reduction": 0.006496751624187906,
+          "regional_1hop_diff": -0.00011971330241067335,
+          "regional_1hop_p_reduction": 0.017491254372813594,
+          "severe_diff": 0.0002124659513356164,
+          "severe_p_reduction": 0.10744627686156921
+        },
+        "GWNet+Rel-GraphWaveNet-Prob": {
+          "random30_deg_diff": -0.00017805449897423387,
+          "random30_deg_p_reduction": 0.0004997501249375312,
+          "random30_deg_ci": [
+            -0.00024189502259777858,
+            -0.00011658543340743678
+          ],
+          "random30_raw_diff": -0.00021296850172802806,
+          "random30_raw_p_reduction": 0.0004997501249375312,
+          "regional_1hop_diff": -0.0002135525573976338,
+          "regional_1hop_p_reduction": 0.0004997501249375312,
+          "severe_diff": -0.00011787503171944991,
+          "severe_p_reduction": 0.0704647676161919
+        },
+        "GeoSynSTG(DualRel)-STG-NoRel": {
+          "random30_deg_diff": -0.0001341398456133902,
+          "random30_deg_p_reduction": 0.0009995002498750624,
+          "random30_deg_ci": [
+            -0.00020404092374718628,
+            -5.705511200858387e-05
+          ],
+          "random30_raw_diff": -0.00019892102864105254,
+          "random30_raw_p_reduction": 0.005997001499250375,
+          "regional_1hop_diff": -0.00024209829280152917,
+          "regional_1hop_p_reduction": 0.0004997501249375312,
+          "severe_diff": -0.00011928587628062814,
+          "severe_p_reduction": 0.24237881059470265
+        }
+      },
+      "aci_range": [
+        0.879843040603428,
+        0.9060549759984106
+      ],
+      "aci_ok": true,
+      "violrate_ok": true,
+      "params_k": {
+        "stg_norel": 214.524,
+        "stg_locrel": 214.524,
+        "stg_synrel": 214.524,
+        "stg_dualrel": 214.524,
+        "s2t": 242.323,
+        "s2t_rel": 242.323,
+        "gwnet": 207.976,
+        "gwnet_rel": 207.976,
+        "hdtts": 199.755,
+        "patchtst": 192.904
+      }
+    },
+    "note": "如实评估 AQI-437 跨架构复现与 24h ACI；Random-30 Healthy-70 与 Regional-25 Healthy_1Hop 的「污染退化削减」单侧 p<0.005、ACI ∈[0.87,0.93]、ViolRate=0.000% 为通过条件"
+  },
+  "overall_pass": false
+}

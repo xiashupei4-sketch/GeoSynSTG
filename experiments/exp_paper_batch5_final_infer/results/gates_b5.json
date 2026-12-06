@@ -1,0 +1,11 @@
+{
+  "B5-G1": {
+    "pass_": true,
+    "note": "T1–T10 全 PASS 且 63 个旧权重 SHA-256 运行后零变动"
+  },
+  "B5-G2": {
+    "pass_": true,
+    "note": "M1–M5 全部主表落盘且数值列无 NaN/Inf"
+  },
+  "overall_pass": true
+}

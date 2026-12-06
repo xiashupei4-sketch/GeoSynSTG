@@ -1,0 +1,20 @@
+# Core environment used for the paper (Python 3.10.9).
+# For CUDA 11.8, install PyTorch from the matching wheel index:
+#   pip install torch==2.7.1 --index-url https://download.pytorch.org/whl/cu118
+torch==2.7.1
+numpy==1.26.4
+pandas==2.3.3
+scipy==1.15.3
+matplotlib==3.10.9
+scikit-learn==1.7.2
+h5py==3.16.0
+tables==3.10.1
+
+# Batch 6 (official third-party point forecasts) uses the dependencies above.
+# Optional, auto-detected:
+#   timm   - official S^2Transformer MLP; if absent, a bit-identical LocalMlp
+#            with the same parameter names/shapes is used.
+#   metis  - official S^2Transformer graph partition; if absent (no C library),
+#            a deterministic balanced spectral partition with the same cluster
+#            size is used instead.
+# Neither optional package is required for any result in this release.

@@ -1,0 +1,52 @@
+[
+  {
+    "name": "T1 字节码隔离 + 63 权重 SHA-256 基线",
+    "pass_": true,
+    "detail": "dont_write_bytecode=True files=63 manifest=63"
+  },
+  {
+    "name": "T2 历史锚点对齐（NA-100 Clean/Random30 TMP）",
+    "pass_": true,
+    "detail": "max|Δ|=4.11e-05 tol=5e-03 seeds=[42, 102, 202]"
+  },
+  {
+    "name": "T3 IDW 严格因果 + Healthy-70 零污染",
+    "pass_": true,
+    "detail": "obs+1e6→IDW max|Δ|=0.0e+00 Healthy max|Δ|=0.0e+00"
+  },
+  {
+    "name": "T4 冻结 2×2 参数量 + Property 1 机器精度",
+    "pass_": true,
+    "detail": "params=[550204, 550204, 550204, 550204] theory_vs_measured max|Δ|=5.96e-08"
+  },
+  {
+    "name": "T5 eps 边界恒等（fp32）+ OutageAug 严格加载",
+    "pass_": true,
+    "detail": "eps0.05-frozen=9.54e-07 epsinf-norel=9.54e-07 aug_params=550204"
+  },
+  {
+    "name": "T6 恢复期掩码几何 + rel 单调性",
+    "pass_": true,
+    "detail": "geom=0.0e+00 recent=0.0e+00 mask=0.0e+00 rel w12=0.250 w6=0.500 exp3=0.644"
+  },
+  {
+    "name": "T7 AQI 修复版 snap 精确恒等（消灭 24× Bug）",
+    "pass_": true,
+    "detail": "total=0.239227 weighted=0.239227 |Δ|=0.0e+00 old/fixed=0.045"
+  },
+  {
+    "name": "T8 全模块 --quick 冒烟",
+    "pass_": true,
+    "detail": "smoke=['clean', 'stress', 'idw', 'attn', 'attn1', 'rec'] aqi_num=(8, 326)"
+  },
+  {
+    "name": "T9 结果数据质量（无 NaN/Inf + n_labels 配对相等）",
+    "pass_": true,
+    "detail": "bad=[] label_equal=True"
+  },
+  {
+    "name": "T10 运行后 SHA-256 零变动",
+    "pass_": true,
+    "detail": "checked=63 changed=0"
+  }
+]

@@ -1,0 +1,10 @@
+﻿bs_used,requested_bs,oom,train_peak_mem_GB,infer_peak_mem_GB,train_step_ms,infer_step_ms,model,params_k
+16,16,False,1.559,0.556,53.78,5.79,PatchTST-Prob,494.1
+16,16,False,1.164,0.271,65.58,4.86,iTransformer-Prob,470.8
+16,16,False,4.599,0.977,125.87,41.5,GraphWaveNet-Prob,567.7
+16,16,False,3.425,0.976,98.76,31.65,GWNet-NoAdp,486.8
+16,16,False,1.602,0.555,80.03,6.83,G1-LocalGAT,443.7
+16,16,False,1.67,0.556,109.88,11.78,M16-FreeSuper,549.4
+16,16,False,1.672,0.556,131.7,13.13,M16-GeoSynSTG,550.2
+16,16,False,1.679,0.556,126.35,14.33,M25-GeoSynSTG,550.6
+16,16,False,1.908,0.559,77.97,8.07,G2-GlobalGeo,443.6
