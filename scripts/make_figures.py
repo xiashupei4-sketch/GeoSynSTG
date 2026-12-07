@@ -211,18 +211,22 @@ def make_fig1(out_dir):
 
         if idx == 0:
             ax.annotate(f"PatchTST (single-station)\n{p_val:.4f} (+0.0%)",
-                        xy=(4.8, p_val), xytext=(4.35, 1.66),
-                        ha="center", va="bottom", fontsize=7.2, color=C_DARK, fontweight="bold",
+                        xy=(4.8, p_val), xytext=(4.30, 1.63),
+                        ha="center", va="bottom", fontsize=7.1, color=C_DARK, fontweight="bold",
                         bbox=dict(boxstyle="round,pad=0.24", fc="white", ec="#BBBBBB", lw=0.7),
                         arrowprops=dict(arrowstyle="->", color=C_DARK, lw=0.9))
-            ax.text(0.05, ylim[1] - 0.025, "Ranking reversal zone\n(worse than single-station)",
-                    ha="left", va="top", fontsize=7.3, color=C_VERM, style="italic")
+            ax.text(0.02, ylim[1] - 0.022, "Spatial fusion hurts\n(worse than single-station)",
+                    ha="left", va="top", fontsize=7.4, color="#B84A00",
+                    fontweight="bold", style="italic")
         else:
             ax.annotate(f"PatchTST (single-station)\n{p_val:.4f} (+0.0%)",
-                        xy=(5.15, p_val), xytext=(4.35, 1.66),
-                        ha="center", va="bottom", fontsize=7.2, color=C_DARK, fontweight="bold",
+                        xy=(5.15, p_val), xytext=(4.30, 1.60),
+                        ha="center", va="bottom", fontsize=7.1, color=C_DARK, fontweight="bold",
                         bbox=dict(boxstyle="round,pad=0.24", fc="white", ec="#BBBBBB", lw=0.7),
                         arrowprops=dict(arrowstyle="->", color=C_DARK, lw=0.9))
+            ax.text(5.38, ylim[1] - 0.022, "Spatial fusion hurts\n(worse than single-station)",
+                    ha="right", va="top", fontsize=7.4, color="#B84A00",
+                    fontweight="bold", style="italic")
 
         xs = np.arange(len(models))
         for i, (mkey, mlabel, col) in enumerate(models):
@@ -232,6 +236,10 @@ def make_fig1(out_dir):
             ax.scatter(i, st, s=54, facecolors=col, edgecolors=C_DARK, lw=0.6, zorder=5)
 
             y_txt = st + 0.018
+            if idx == 0 and mkey == "HD-TTS-Prob":
+                ax.text(i, cl - 0.018, f"{st:.3f}\n(+{pct:.1f}%)", ha="center", va="top",
+                        fontsize=7.0, color="#A86B00", fontweight="bold")
+                continue
             if idx == 0 and mkey == "GraphWaveNet-Prob":
                 ax.text(i, cl - 0.018, f"{st:.3f}\n(+{pct:.1f}%)", ha="center", va="top",
                         fontsize=7.0, color=col, fontweight="bold")
@@ -272,18 +280,19 @@ def make_fig2(out_dir):
     import matplotlib.pyplot as plt
     from matplotlib.patches import FancyBboxPatch, FancyArrowPatch
 
-    fig, ax = plt.subplots(figsize=(12.4, 4.9))
-    ax.set_xlim(0, 24.4)
-    ax.set_ylim(0, 9.6)
+    fig, ax = plt.subplots(figsize=(12.4, 5.05), facecolor="white")
+    ax.set_facecolor("white")
+    ax.set_xlim(-0.25, 24.4)
+    ax.set_ylim(0, 9.8)
     ax.axis("off")
 
-    def box(x, y, w, h, text, fc, ec, title=None, fontsize=7.5, bold=False, lw=1.1):
+    def box(x, y, w, h, text, fc, ec, title=None, fontsize=7.3, bold=False, lw=1.05):
         p = FancyBboxPatch((x, y), w, h, boxstyle="round,pad=0.14", fc=fc, ec=ec, lw=lw, zorder=3)
         ax.add_patch(p)
         if title:
-            ax.text(x + w / 2, y + h - 0.25, title, ha="center", va="top",
+            ax.text(x + w / 2, y + h - 0.22, title, ha="center", va="top",
                     fontsize=fontsize + 0.35, fontweight="bold", color=ec, zorder=4)
-            ax.text(x + w / 2, y + (h - 0.42) / 2, text, ha="center", va="center",
+            ax.text(x + w / 2, y + (h - 0.44) / 2, text, ha="center", va="center",
                     fontsize=fontsize, color=C_DARK, zorder=4, linespacing=1.28)
         else:
             ax.text(x + w / 2, y + h / 2, text, ha="center", va="center",
@@ -299,88 +308,90 @@ def make_fig2(out_dir):
     for cx, lbl in [(2.2, "1. Causal Input & Encoding"),
                     (10.0, "2. Parallel Dual-Scale Spatial Branches (Zero Station IDs)"),
                     (19.7, "3. Gating & Quantile Output")]:
-        ax.text(cx, 9.25, lbl, ha="center", va="center", fontsize=8.8, fontweight="bold", color=C_DARK)
+        ax.text(cx, 9.48, lbl, ha="center", va="center", fontsize=8.8, fontweight="bold", color=C_DARK)
 
-    box(0.4, 6.25, 3.6, 2.3,
+    box(0.4, 6.50, 3.6, 2.25,
         "48h Causal LOCF Obs.\n+ Validity Mask m\n+ Diurnal/Annual Enc.\n[N × 48 × (2C + 4)]",
-        "#F4F6F8", C_GRAY, title="Causal Sensor Inputs", fontsize=7.3)
+        "#F8F9FA", C_GRAY, title="Causal Sensor Inputs", fontsize=7.1)
 
-    box(0.4, 2.95, 3.6, 2.3,
+    box(0.4, 3.25, 3.6, 2.25,
         "15 Overlapping Patches\n2-Layer Transformer\n+ Final-Step Skip\n→ H⁽⁰⁾ ∈ ℝᴺˣᵈ",
-        "#EEF5FB", C_BLUE, title="Patched Temporal Enc.", fontsize=7.3)
+        "#F5F9FD", C_BLUE, title="Patched Temporal Enc.", fontsize=7.1)
 
-    box(0.4, 0.45, 3.6, 1.75,
-        "12h Validity Mean (w12)\nrᵢ ∈ [0, 1]  →  log(rᵢ + ε)",
-        "#FDECE8", C_VERM, title="Source Reliability", fontsize=7.2, lw=1.35)
+    box(0.4, 0.38, 3.6, 2.12,
+        "12h Validity (w12 / exp3)\nrᵢ ∈ [0, 1] → log(rᵢ + ε)\nUnprotected: r = 0 spills\nDiscounted: downweights r = 0",
+        "#FDF5F3", C_VERM, title="Source Reliability", fontsize=6.55, lw=1.25)
 
-    arrow(2.2, 6.12, 2.2, 5.38)
-    ax.add_patch(FancyArrowPatch((0.32, 7.1), (0.32, 1.35), connectionstyle="arc3,rad=0.14",
-                                 arrowstyle="-|>", mutation_scale=10, color=C_VERM, lw=1.25, ls="--", zorder=5))
+    arrow(2.2, 6.36, 2.2, 5.64)
+    ax.add_patch(FancyArrowPatch((0.26, 7.35), (0.26, 1.45), connectionstyle="arc3,rad=0.11",
+                                 arrowstyle="-|>", mutation_scale=10, color=C_VERM, lw=1.2, ls="--", zorder=5))
 
-    ax.scatter(4.55, 4.95, s=34, c=C_DARK, zorder=6)
-    arrow(4.12, 4.10, 4.50, 4.86, rad=-0.10)
+    ax.scatter(4.55, 5.20, s=34, c=C_DARK, zorder=6)
+    arrow(4.12, 4.35, 4.50, 5.10, rad=-0.10)
 
-    ax.add_patch(FancyBboxPatch((5.1, 5.55), 9.8, 3.0, boxstyle="round,pad=0.14",
-                                fc="#F2F8FC", ec=C_BLUE, lw=1.1, ls="--", zorder=1))
-    ax.text(10.0, 8.38, "Local-to-Mesoscale Branch Hˡᵒᶜ (k = 8, ≤ 500 km, 3-dim planar geom.)",
+    ax.add_patch(FancyBboxPatch((5.05, 5.75), 9.9, 3.0, boxstyle="round,pad=0.14",
+                                fc="#F7FBFE", ec=C_BLUE, lw=1.0, ls="--", zorder=1))
+    ax.text(10.0, 8.60, "Local-to-Mesoscale Branch Hˡᵒᶜ (k = 8, ≤ 500 km, 3-dim planar geom.)",
             ha="center", va="top", fontsize=6.9, fontweight="bold", color=C_BLUE)
 
-    box(5.4, 5.85, 4.2, 1.95,
+    box(5.35, 6.02, 4.15, 2.00,
         "2-Layer Geometric GATv2\nFP32 scatter-softmax\nDynamic tangent-plane graph",
-        "white", C_BLUE, fontsize=7.2)
-    box(10.2, 6.05, 4.4, 1.55,
-        "Entry 1: Local Source Bias\n" + r"$\tilde{s}_{j\to i} = s_{j\to i} + \log(r_j + \epsilon)$",
-        "#FDECE8", C_VERM, fontsize=7.1, bold=True, lw=1.4)
+        "white", C_BLUE, fontsize=7.0)
+    box(10.12, 6.02, 4.55, 2.00,
+        r"$\tilde{s}_{j\to i} = s_{j\to i} + \log(r_j + \epsilon)$" + "\nSuppresses 1–2 Hop spillover",
+        "#FDF5F3", C_VERM, title="Entry 1: Local Source Bias", fontsize=6.75, lw=1.25)
 
-    arrow(4.64, 5.05, 5.30, 6.70, color=C_BLUE, lw=1.4, rad=-0.12)
-    arrow(10.08, 6.82, 9.72, 6.82, color=C_VERM, lw=1.35)
+    arrow(4.64, 5.30, 5.25, 6.95, color=C_BLUE, lw=1.35, rad=-0.12)
+    arrow(10.00, 7.02, 9.62, 7.02, color=C_VERM, lw=1.3)
 
-    ax.add_patch(FancyBboxPatch((5.1, 1.15), 9.8, 3.9, boxstyle="round,pad=0.14",
-                                fc="#FFF9EE", ec=C_ORANGE, lw=1.1, ls="--", zorder=1))
-    ax.text(10.0, 4.88, "Parallel Synoptic Supernode Branch Hˢʸⁿ (M = 16 or 25 anchors)",
+    ax.add_patch(FancyBboxPatch((5.05, 0.95), 9.9, 4.05, boxstyle="round,pad=0.14",
+                                fc="#FFFDF7", ec=C_ORANGE, lw=1.0, ls="--", zorder=1))
+    ax.text(10.0, 4.86, "Parallel Synoptic Supernode Branch Hˢʸⁿ (M = 16 or 25 anchors)",
             ha="center", va="top", fontsize=6.9, fontweight="bold", color="#A86B00")
 
-    box(5.4, 2.82, 2.75, 1.58,
+    box(5.35, 2.88, 2.72, 1.52,
         "Station → Super\nAnisotropic Ψᵢₙ\n+ FP32 softmax",
-        "white", C_ORANGE, fontsize=7.0)
-    box(8.62, 2.82, 2.75, 1.58,
+        "white", C_ORANGE, fontsize=6.9)
+    box(8.52, 2.88, 2.72, 1.52,
         "Super ↔ Super\n2× Independent\nSelf-Attention",
-        "white", C_ORANGE, fontsize=7.0)
-    box(11.84, 2.82, 2.75, 1.58,
+        "white", C_ORANGE, fontsize=6.9)
+    box(11.68, 2.88, 2.72, 1.52,
         "Super → Station\nReverse Ψₒᵤₜ\n→ Hˢʸⁿ ∈ ℝᴺˣᵈ",
-        "white", C_ORANGE, fontsize=7.0)
+        "white", C_ORANGE, fontsize=6.9)
 
-    box(5.4, 1.38, 6.1, 1.05,
-        "Entry 2: Supernode Source Bias\n+ log(rᵢ + ε)   (FP32)",
-        "#FDECE8", C_VERM, fontsize=7.0, bold=True, lw=1.4)
+    box(5.35, 1.15, 8.45, 1.28,
+        "+ log(rᵢ + ε) in FP32  |  Suppresses ≥3-Hop remote spillover",
+        "#FDF5F3", C_VERM, title="Entry 2: Supernode Source Bias", fontsize=6.75, lw=1.25)
 
-    arrow(4.64, 4.86, 5.30, 3.65, color="#A86B00", lw=1.4, rad=0.12)
-    arrow(8.26, 3.60, 8.50, 3.60, color="#A86B00", lw=1.2)
-    arrow(11.48, 3.60, 11.72, 3.60, color="#A86B00", lw=1.2)
-    arrow(6.78, 2.55, 6.78, 2.72, color=C_VERM, lw=1.3)
+    arrow(4.64, 5.10, 5.25, 3.68, color="#A86B00", lw=1.35, rad=0.12)
+    arrow(8.18, 3.64, 8.40, 3.64, color="#A86B00", lw=1.2)
+    arrow(11.35, 3.64, 11.56, 3.64, color="#A86B00", lw=1.2)
+    arrow(6.71, 2.55, 6.71, 2.76, color=C_VERM, lw=1.25)
 
-    arrow(4.12, 1.32, 5.28, 1.88, color=C_VERM, lw=1.25, ls="--", rad=0.06)
-    ax.plot([11.62, 14.72, 14.72], [1.90, 1.90, 5.25], color=C_VERM, lw=1.15, ls="--", zorder=4)
-    arrow(14.72, 5.25, 13.85, 5.95, color=C_VERM, lw=1.15, ls="--", rad=0.18)
+    arrow(4.12, 1.44, 5.22, 1.78, color=C_VERM, lw=1.2, ls="--", rad=0.05)
+    ax.plot([13.94, 14.78, 14.78, 12.40], [1.78, 1.78, 5.38, 5.38],
+            color=C_VERM, lw=1.15, ls="--", zorder=4)
+    arrow(12.40, 5.38, 12.40, 5.90, color=C_VERM, lw=1.15, ls="--")
 
-    box(15.65, 5.05, 3.65, 2.75,
+    box(15.65, 5.25, 3.65, 2.80,
         "Per-Variable Gate gᵥ\n(zero-init, b = −2.0)\nhᵥ = LN(hˡᵒᶜ + gᵥ ⊙ hˢʸⁿ)",
-        "#EBF7F2", C_TEAL, title="Residual Gating", fontsize=7.0)
+        "#F4FAF7", C_TEAL, title="Residual Gating", fontsize=7.0)
 
-    box(19.95, 5.05, 4.05, 2.75,
+    box(19.95, 5.25, 4.05, 2.80,
         "11 Non-Crossing Quantiles\n(median ± softplus)\nHard Projection:\nDEW ≤ TMP, WSPD/PM₂.₅ ≥ 0",
-        "#F5EFF9", "#6B4C9A", title="Constrained Prob. Head", fontsize=6.8)
+        "#F9F6FC", "#6B4C9A", title="Constrained Prob. Head", fontsize=6.8)
 
-    box(15.65, 1.15, 8.35, 2.85,
+    box(15.65, 0.95, 8.35, 3.15,
         "Loss: Trapezoidal CRPS + 0.25·twCRPS (monotone vᵤ)\n"
         "Eval: Physical CRPS, Offline Outage Replay & 24h ACI (App. S7)\n"
-        "Scale: O(Nk + NM + M²) linear | Drop-in on 3 backbones",
-        "#F7F7F7", C_GRAY, title="Objective, Complexity & Deployment", fontsize=6.6)
+        "Scale: O(Nk + NM + M²) linear | Drop-in on 3 backbones\n"
+        "Equal rⱼ ≡ r₀: bias cancels exactly (recovers original forward)",
+        "#F8F9FA", C_GRAY, title="Objective, Complexity & Deployment", fontsize=6.55)
 
-    arrow(15.02, 6.82, 15.54, 6.60, color=C_BLUE, lw=1.4)
-    arrow(15.02, 3.58, 15.54, 5.80, color="#A86B00", lw=1.4)
-    arrow(19.42, 6.42, 19.84, 6.42, color=C_TEAL, lw=1.4)
-    arrow(21.95, 4.92, 21.95, 4.12, color="#6B4C9A", lw=1.25)
+    arrow(15.05, 7.02, 15.54, 6.80, color=C_BLUE, lw=1.35)
+    arrow(15.05, 3.64, 15.54, 6.00, color="#A86B00", lw=1.35)
+    arrow(19.42, 6.65, 19.84, 6.65, color=C_TEAL, lw=1.35)
+    arrow(21.95, 5.12, 21.95, 4.22, color="#6B4C9A", lw=1.2)
 
     save_fig(fig, "Fig2_architecture", out_dir)
 
